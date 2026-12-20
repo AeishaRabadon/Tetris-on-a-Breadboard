@@ -6,3 +6,7 @@ Source Files:
 tetris.cpp: main game firmware. Runs four synchronous state machines (button, game, display, buzzer) on a 5 ms timer-interrupt scheduler. Handles piece movement, rotation, line clearing, level-based speed-up, and EEPROM high scores.
 
 timerISR.h, helper.h, spiAVR: UCR EE120B course-provided headers for timer setup, helpers, and SPI initialization.
+
+Video:
+
+Documents:

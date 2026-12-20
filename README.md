@@ -26,12 +26,12 @@ A playable Tetris game on an ATmega328P (Elegoo Uno R3) with a custom ST7735R SP
 ## Hardware
 Elegoo Uno R3, HiLetGo 1.8" ST7735R display, passive buzzer, 7 buttons, 1k resistors, breadboard, jumper wires.
 
-![Wiring diagram](images/Tetris wiring.png)
+![Wiring diagram](Tetris%20Wiring.png)
 
 ## Design
-![Task diagram](images/task.png)
+![Task diagram](Task.png)
 
-The full report has the pin table, state machine diagrams, and user guide: [Project report (PDF)](docs/Tetris_on_a_Breadboard.pdf)
+The full report has the pin table, state machine diagrams, and user guide: [Project report (PDF)](Aeisha%20Rabadon%20Tetris%20on%20a%20Breadboard.pdf)
 
 ## Source Files
 - `tetris.cpp`: all of my code: display driver, game logic, music, sound effects, and EEPROM scores
